@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Catálogo de Séries</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap" rel="stylesheet"/>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <h1>SeriesHub</h1>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Escolha uma série:</h2>
+
+    <div class="buttons">
+      <button onclick="buscarSerie(1)">The Witcher</button>
+      <button onclick="buscarSerie(2)">Breaking Bad</button>
+      <button onclick="buscarSerie(3)">Loki</button>
+      <button onclick="buscarSerie(4)">WandaVision</button>
+      <button onclick="buscarSerie(5)">Outer Banks</button>
+    </div>
+
+    <section id="resultado">
+      <h3 id="titulo"></h3>
+      <p id="genero"></p>
+      <p id="temporadas"></p>
+      <img id="poster" src="" alt="" />
+      <a id="link" href="" target="_blank"></a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
